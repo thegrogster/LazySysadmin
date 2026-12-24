@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% set pageTitle = (title + " | " + site.title) if title else site.title %}
+<title>{{ pageTitle }}</title>
+<meta name="description" content="{{ description or site.description }}">
+<link rel="canonical" href="{{ page.url | absolute }}">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/feed.xml">
+<link rel="preload" href="/assets/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ title or site.title }}">
+<meta property="og:description" content="{{ description or site.description }}">
+<meta property="og:type" content="{{ 'article' if isPost else 'website' }}">
+<meta property="og:url" content="{{ page.url | absolute }}">
+<meta property="og:image" content="{{ '/assets/share.png' | absolute }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1C1917">
+{% block head %}{% endblock %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">{% include "mug.njk" %}<span>The Lazy Sysadmin’s Home Lab</span></a>
+    <nav aria-label="Main">
+      <a href="/about/">About</a>
+      <a href="/feed.xml">RSS</a>
+      {% if site.supportUrl %}<a class="tip" href="{{ site.supportUrl }}" rel="noopener">Buy me a coffee</a>{% endif %}
+    </nav>
+  </div>
+</header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Written by <a href="https://github.com/thegrogster">thegrogster</a>. Spotted a mistake? <a href="{{ site.repo }}/issues">Tell me on GitHub</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

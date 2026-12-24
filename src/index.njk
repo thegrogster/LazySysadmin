@@ -1,0 +1,36 @@
+---
+layout: base.njk
+---
+<section class="hero">
+  <div class="wrap">
+    {% include "mug.njk" %}
+    <div>
+      <h1>The Lazy Sysadmin’s Home Lab</h1>
+      <p>{{ site.description }} Set it up properly once, then go drink your coffee.</p>
+    </div>
+  </div>
+</section>
+<section class="wrap build">
+  <h2>The build, in order</h2>
+  <ol>
+    {% for post in collections.posts %}
+    <li>
+      <span class="num" aria-hidden="true">{{ loop.index | pad }}</span>
+      <div>
+        <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+        <p>{{ post.data.description }}</p>
+        <time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time>
+      </div>
+    </li>
+    {% endfor %}
+    {% for item in site.upNext %}
+    <li class="planned">
+      <span class="num" aria-hidden="true">{{ (collections.posts.length + loop.index) | pad }}</span>
+      <div>
+        <h3>{{ item }}</h3>
+        {% if loop.first %}<p>Planned next.</p>{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>

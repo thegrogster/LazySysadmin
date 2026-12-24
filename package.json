@@ -1,0 +1,17 @@
+{
+  "name": "lazysysadmin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The Lazy Sysadmin's Home Lab, a blog at blog.thegrogster.com",
+  "scripts": {
+    "start": "eleventy --serve",
+    "check": "node scripts/check.mjs",
+    "build": "npm run check && eleventy"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0",
+    "@11ty/eleventy-plugin-rss": "^2.0.4",
+    "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2"
+  }
+}

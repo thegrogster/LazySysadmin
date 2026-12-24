@@ -1,0 +1,14 @@
+---
+layout: base.njk
+---
+<article class="wrap prose">
+  <h1>{{ title }}</h1>
+  <p class="meta">Part {{ collections.posts | partOf(page.url) }} of the build. <time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></p>
+  {{ content | safe }}
+  {% if site.supportUrl %}
+  <aside class="support"><p>If this saved you an evening, you can <a href="{{ site.supportUrl }}" rel="noopener">buy me a coffee</a>.</p></aside>
+  {% endif %}
+</article>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ title | json | safe }},"description":{{ description | json | safe }},"datePublished":"{{ page.date | isoDate }}","author":{"@type":"Person","name":{{ site.author | json | safe }},"url":"https://github.com/thegrogster"},"image":"{{ '/assets/share.png' | absolute }}","mainEntityOfPage":"{{ page.url | absolute }}"}
+</script>
