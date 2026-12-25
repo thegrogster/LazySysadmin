@@ -13,7 +13,7 @@ Set aside an evening. Most of it is waiting for progress bars.
 
 ## The computer
 
-Mine is built from scrap parts. You could put together something similar for as little as $300.
+Mine is a small office PC, put together from scrap parts:
 
 | Part | What I used |
 |------|-------------|
@@ -22,7 +22,14 @@ Mine is built from scrap parts. You could put together something similar for as 
 | Memory | 32 GB DDR4-3200 (two 16 GB sticks from different makers) |
 | Storage | One 512 GB NVMe drive |
 
-You don't need to match it. Here's what matters when you're digging through the parts bin:
+You don't need to match it. Prices here are Canadian, as of December 2026:
+
+- **About $100** can get you a similar used PC with 16 GB of memory and a 256 GB SSD. That's plenty to start with.
+- **About $300** gets you to what I have, if you can find the memory. 16 GB modules are scarce right now, and memory and SSD prices are up.
+
+I'd start with the cheaper one and add memory when you run short. Check which kind it takes before you buy: small PCs like this one use laptop-size modules, called SO-DIMMs.
+
+Here's what matters when you're digging through the parts bin:
 
 - **A 64-bit processor with virtualization.** Almost any desktop chip from the last ten years has it. Intel calls it VT-x and AMD calls it AMD-V or SVM.
 - **Memory first.** You'll run out of memory long before you run out of processor. 8 GB is enough to learn on. 16 GB or more is comfortable.
