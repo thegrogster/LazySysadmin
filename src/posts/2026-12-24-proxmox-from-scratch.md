@@ -17,10 +17,10 @@ Mine is built from scrap parts. You could put together something similar for as 
 
 | Part | What I used |
 |------|-------------|
+| Computer | Lenovo ThinkCentre M75q Gen 2, a one-litre mini PC |
 | Processor | AMD Ryzen 7 PRO 5750GE (8 cores), with built-in Radeon graphics |
 | Memory | 32 GB DDR4-3200 (two 16 GB sticks from different makers) |
 | Storage | One 512 GB NVMe drive |
-| Computer | [[FILL IN: confirm the Lenovo model]] |
 
 You don't need to match it. Here's what matters when you're digging through the parts bin:
 
@@ -60,7 +60,7 @@ The installer asks for a full hostname, such as `pve01.home.arpa`. Think about i
    ```
 
 3. Write it to a USB stick with [Rufus](https://rufus.ie) or [balenaEtcher](https://etcher.balena.io). This erases the stick. If Rufus asks which mode to use, choose **DD**.
-4. Start the computer and open its BIOS, usually with Delete or F2. Turn on virtualization (VT-x, AMD-V or SVM). If there's a setting for what happens after a power failure, set it to turn back on.
+4. Start the computer and open its BIOS, usually with Delete or F2. On a ThinkCentre like mine it's F1. Turn on virtualization (VT-x, AMD-V or SVM). If there's a setting for what happens after a power failure, set it to turn back on.
 5. Boot from the USB stick and choose the graphical installer.
 6. Pick the drive, your country and your time zone.
 7. Set the root password. Use your password manager to generate it, 20 characters or more. You'll have to type this one by hand at least once, so a passphrase of six random words is a good choice.
