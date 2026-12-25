@@ -17,11 +17,10 @@ Mine is built from scrap parts. You could put together something similar for as 
 
 | Part | What I used |
 |------|-------------|
-| Processor | [[FILL IN: exact Ryzen model]], with built-in Radeon graphics |
-| Memory | [[FILL IN: how much, and what type]] |
+| Processor | AMD Ryzen 7 PRO 5750GE (8 cores), with built-in Radeon graphics |
+| Memory | 32 GB DDR4-3200 (two 16 GB sticks from different makers) |
 | Storage | One 512 GB NVMe drive |
-| Motherboard or model | [[FILL IN]] |
-| Case and power supply | [[FILL IN]] |
+| Computer | [[FILL IN: confirm the Lenovo model]] |
 
 You don't need to match it. Here's what matters when you're digging through the parts bin:
 
