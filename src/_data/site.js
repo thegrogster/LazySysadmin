@@ -13,7 +13,6 @@ export default {
 
   // Planned posts, shown on the home page under the published ones.
   upNext: [
-    "Proxmox from scratch",
     "Containers or virtual machines: which one, and when",
     "Backups, and proving they restore",
     "One login for the whole lab",
